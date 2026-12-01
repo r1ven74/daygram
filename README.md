@@ -9,17 +9,17 @@
 Выберите нужную платформу ниже (замените ссылки на прямые ссылки из раздела **Releases**):
 
 ### 📱 Android
-* **Скачать APK:** [Daygram для Android (Releases)]([https://github.com](https://github.com/r1ven74/daygram/releases/tag/android-v1.0.0))
+* **Скачать APK:** [Daygram для Android (Releases)](https://github.com/r1ven74/daygram/releases/tag/android-v1.0.0)
 * **Установка:** скачайте `.apk` файл и разрешите установку из неизвестных источников при запуске.
 
 ### 🍏 iOS (iPhone / iPad)
-* **Скачать IPA:** [Daygram для iOS (Releases)]([https://github.com](https://github.com/r1ven74/daygram/releases/tag/ios-v1.0.0))
+* **Скачать IPA:** [Daygram для iOS (Releases)](https://github.com/r1ven74/daygram/releases/tag/ios-v1.0.0)
 * **Инструкция по установке:** так как приложения нет в App Store, его нужно установить через ПК с помощью Sideloadly. Подробный гайд с картинками доступен по ссылке:  
   👉 **[Как установить Daygram на iPhone (подробная инструкция)](https://telegra.ph/KAK-USTANOVIT-DAYGRAM-NA-IPHONE-10-12)**
   *(Обратите внимание: при установке через бесплатный Apple ID приложение нужно переподписывать раз в 7 дней).*
 
 ### 💻 ПК (Windows / Linux)
-* **Скачать клиент для ПК:** [Daygram для ПК (Releases)]([https://github.com](https://github.com/r1ven74/daygram/releases/tag/win-v1.0.0))
+* **Скачать клиент для ПК:** [Daygram для ПК (Releases)](https://github.com/r1ven74/daygram/releases/tag/win-v1.0.0)
 * **Установка:** распакуйте архив (или запустите `.exe` / бинарный файл).
 
 ---
@@ -28,4 +28,3 @@
 1. Перейдите по любой из ссылок выше (или откройте вкладку **Releases** справа).
 2. В самом свежем релизе раскройте список **Assets** внизу поста.
 3. Нажмите на файл, подходящий для вашего устройства, чтобы начать загрузку.
-
