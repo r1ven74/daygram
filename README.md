@@ -6,7 +6,7 @@
 
 ## 📥 Скачать
 
-Выберите нужную платформу ниже (замените ссылки на прямые ссылки из раздела **Releases**):
+Выберите нужную платформу ниже:
 
 ### 📱 Android
 * **Скачать APK:** [Daygram для Android (Releases)](https://github.com/r1ven74/daygram/releases/tag/android-v1.0.0)
